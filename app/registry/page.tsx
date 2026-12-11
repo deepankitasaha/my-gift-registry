@@ -59,8 +59,7 @@ export default async function RegistryPage() {
           </h1>
           <p className="max-w-[520px] text-lg leading-relaxed text-muted">
                        i wish for these things so you know what you have to do.
-            Reserving it hides it from everyone else, so no two people send
-            the same thing.
+           
           </p>
         </div>
 
